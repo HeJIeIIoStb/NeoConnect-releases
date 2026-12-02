@@ -1,0 +1,7 @@
+# Готовые файлы выкладываются в Releases, а не в git
+*.exe
+*.zip
+*.dll
+*.sys
+*.neokeys
+*.dat
